@@ -9,7 +9,7 @@ avg_lengths = []
 avg_qualities = []
 
 for sample in df["sample_id"]:
-    
+    لا
     # 🔥 يدور على _1 أو _2
     file1 = f"data/{sample}_1.fastq.gz"
     file2 = f"data/{sample}_2.fastq.gz"
